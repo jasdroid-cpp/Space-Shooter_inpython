@@ -1,5 +1,0 @@
-cd /d "D:\python games\spaceshooter\Space Shooter Tutorial"
-"C:\Users\amard\AppData\Local\Programs\Python\Python315\python.exe" main.py
-
-cd /d "D:\python games\Flappybirdproject"
-"C:\Users\amard\AppData\Local\Programs\Python\Python315\python.exe" main.py
